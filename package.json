@@ -1,0 +1,16 @@
+{
+  "name": "courselerator",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Courselerator — a Tampermonkey course-study assistant. Chaoxing support first.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test",
+    "check": "node --test && node scripts/check-output.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.27.0",
+    "jsdom": "^27.0.0"
+  }
+}
